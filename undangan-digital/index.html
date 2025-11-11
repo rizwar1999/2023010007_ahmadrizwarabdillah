@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Pernikahan - Ibnu & Fadilah</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Music Player -->
+    <div class="music-player" id="musicPlayer">
+        <button class="music-toggle" id="musicToggle">
+            <span class="music-icon">🎵</span>
+        </button>
+    </div>
+    <audio id="bgMusic" loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Cover Section -->
+    <section class="cover-section" id="cover">
+        <div class="cover-overlay"></div>
+        <div class="cover-content">
+            <div class="cover-text">
+                <p class="cover-greeting">The Wedding of</p>
+                <h1 class="couple-names">Ibnu & Fadilah</h1>
+                <div class="wedding-date">
+                    <p>Minggu, 3 Agustus 2025</p>
+                </div>
+                <div class="guest-name">
+                    <p>Kepada Yth.</p>
+                    <p class="guest">Bapak/Ibu/Saudara/i</p>
+                </div>
+                <button class="btn-open" id="btnOpen">
+                    <span>Buka Undangan</span>
+                    <span class="btn-icon">💌</span>
+                </button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="scroll-arrow">↓</div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="main-content" id="mainContent">
+        
+        <!-- Ayat Section -->
+        <section class="ayat-section fade-in">
+            <div class="container">
+                <div class="ayat-content">
+                    <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+                    <div class="ayat-arabic">
+                        وَمِنْ كُلِّ شَيْءٍ خَلَقْنَا زَوْجَيْنِ لَعَلَّكُمْ تَذَكَّرُونَ
+                    </div>
+                    <p class="ayat-translation">
+                        "Dan segala sesuatu Kami ciptakan berpasang-pasangan supaya kamu mengingat akan kebesaran Allah."
+                    </p>
+                    <p class="ayat-source">(QS. Adz-Dzariyat: 49)</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Couple Section -->
+        <section class="couple-section fade-in">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Assalamu'alaikum Warahmatullahi Wabarakatuh</h2>
+                    <p>Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyelenggarakan pernikahan putra-putri kami:</p>
+                </div>
+                
+                <div class="couple-container">
+                    <!-- Groom -->
+                    <div class="couple-card">
+                        <div class="couple-photo">
+                            <div class="photo-frame">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop" alt="Ibnu Hasyim">
+                            </div>
+                        </div>
+                        <div class="couple-info">
+                            <h3>Ibnu Hasyim</h3>
+                            <p class="couple-detail">Putra dari</p>
+                            <p class="parent-name">Bapak Nur Hasyim & Ibu Sulastri</p>
+                            <p class="couple-address">Menco, Wedung, Demak</p>
+                            <div class="social-links">
+                                <a href="https://instagram.com" target="_blank" class="social-btn">📷 Instagram</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="couple-divider">
+                        <div class="heart-icon">❤️</div>
+                    </div>
+
+                    <!-- Bride -->
+                    <div class="couple-card">
+                        <div class="couple-photo">
+                            <div class="photo-frame">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop" alt="Lina Fadilah">
+                            </div>
+                        </div>
+                        <div class="couple-info">
+                            <h3>Lina Fadilah</h3>
+                            <p class="couple-detail">Putri dari</p>
+                            <p class="parent-name">Bapak Ngadini & Ibu Rukimah</p>
+                            <p class="couple-address">Damarjati, Kalinyamatan, Jepara</p>
+                            <div class="social-links">
+                                <a href="https://instagram.com" target="_blank" class="social-btn">📷 Instagram</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Countdown Section -->
+        <section class="countdown-section fade-in">
+            <div class="container">
+                <h2>Menghitung Hari</h2>
+                <div class="countdown" id="countdown">
+                    <div class="countdown-item">
+                        <span class="countdown-value" id="days">00</span>
+                        <span class="countdown-label">Hari</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-value" id="hours">00</span>
+                        <span class="countdown-label">Jam</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-value" id="minutes">00</span>
+                        <span class="countdown-label">Menit</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-value" id="seconds">00</span>
+                        <span class="countdown-label">Detik</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Event Section -->
+        <section class="event-section fade-in">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Waktu & Tempat Acara</h2>
+                    <p>Dengan penuh kebahagiaan, kami mengundang Bapak/Ibu/Saudara/i untuk hadir di acara pernikahan kami</p>
+                </div>
+
+                <div class="event-container">
+                    <!-- Akad Nikah -->
+                    <div class="event-card">
+                        <div class="event-icon">💍</div>
+                        <h3>Akad Nikah</h3>
+                        <div class="event-details">
+                            <p class="event-day">Minggu</p>
+                            <p class="event-date">03 Agustus 2025</p>
+                            <p class="event-time">⏰ 11:00 WIB - Selesai</p>
+                            <p class="event-location">📍 Kediaman Mempelai Wanita</p>
+                            <p class="event-address">Ds. Damarjati Watuanten RT 04 RW 02<br>Kalinyamatan, Jepara</p>
+                        </div>
+                        <div class="event-actions">
+                            <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Akad+Nikah+Ibnu+%26+Fadilah&dates=20250803T040000Z/20250803T060000Z" target="_blank" class="btn-event">📅 Simpan Tanggal</a>
+                            <a href="https://maps.google.com" target="_blank" class="btn-event">🗺️ Lihat Lokasi</a>
+                        </div>
+                    </div>
+
+                    <!-- Resepsi -->
+                    <div class="event-card">
+                        <div class="event-icon">🎉</div>
+                        <h3>Resepsi Pernikahan</h3>
+                        <div class="event-details">
+                            <p class="event-day">Minggu</p>
+                            <p class="event-date">03 Agustus 2025</p>
+                            <p class="event-time">⏰ 13:00 WIB - Selesai</p>
+                            <p class="event-location">📍 Kediaman Mempelai Wanita</p>
+                            <p class="event-address">Ds. Damarjati Watuanten RT 04 RW 02<br>Kalinyamatan, Jepara</p>
+                        </div>
+                        <div class="event-actions">
+                            <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Resepsi+Pernikahan+Ibnu+%26+Fadilah&dates=20250803T060000Z/20250803T100000Z" target="_blank" class="btn-event">📅 Simpan Tanggal</a>
+                            <a href="https://maps.google.com" target="_blank" class="btn-event">🗺️ Lihat Lokasi</a>
+                        </div>
+                    </div>
+
+                    <!-- Ngunduh Mantu -->
+                    <div class="event-card">
+                        <div class="event-icon">🏠</div>
+                        <h3>Ngunduh Mantu</h3>
+                        <div class="event-details">
+                            <p class="event-day">Jumat</p>
+                            <p class="event-date">08 Agustus 2025</p>
+                            <p class="event-time">⏰ 10:00 WIB - Selesai</p>
+                            <p class="event-location">📍 Kediaman Mempelai Pria</p>
+                            <p class="event-address">Menco, Wedung<br>Demak</p>
+                        </div>
+                        <div class="event-actions">
+                            <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ngunduh+Mantu+Ibnu+%26+Fadilah&dates=20250808T030000Z/20250808T070000Z" target="_blank" class="btn-event">📅 Simpan Tanggal</a>
+                            <a href="https://maps.google.com" target="_blank" class="btn-event">🗺️ Lihat Lokasi</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="gallery-section fade-in">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Galeri Foto</h2>
+                    <p>Momen indah kami bersama</p>
+                </div>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600&h=800&fit=crop" alt="Gallery 1" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?w=600&h=800&fit=crop" alt="Gallery 2" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=600&h=800&fit=crop" alt="Gallery 3" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1591604466107-ec97de577aff?w=600&h=800&fit=crop" alt="Gallery 4" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=600&h=800&fit=crop" alt="Gallery 5" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=600&h=800&fit=crop" alt="Gallery 6" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RSVP Section -->
+        <section class="rsvp-section fade-in">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Konfirmasi Kehadiran</h2>
+                    <p>Mohon konfirmasi kehadiran Anda</p>
+                </div>
+                <div class="rsvp-form-container">
+                    <form class="rsvp-form" id="rsvpForm">
+                        <div class="form-group">
+                            <label for="rsvpName">Nama Lengkap</label>
+                            <input type="text" id="rsvpName" name="name" required placeholder="Masukkan nama Anda">
+                        </div>
+                        <div class="form-group">
+                            <label for="rsvpGuests">Jumlah Tamu</label>
+                            <select id="rsvpGuests" name="guests" required>
+                                <option value="">Pilih jumlah tamu</option>
+                                <option value="1">1 Orang</option>
+                                <option value="2">2 Orang</option>
+                                <option value="3">3 Orang</option>
+                                <option value="4">4 Orang</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Konfirmasi Kehadiran</label>
+                            <div class="radio-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="attendance" value="hadir" required>
+                                    <span>✅ Hadir</span>
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="attendance" value="tidak-hadir">
+                                    <span>❌ Tidak Hadir</span>
+                                </label>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn-submit">Kirim Konfirmasi</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gift Section -->
+        <section class="gift-section fade-in">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Amplop Digital</h2>
+                    <p>Tanpa mengurangi rasa hormat, bagi yang ingin memberikan tanda kasih dapat melalui:</p>
+                </div>
+                <div class="gift-container">
+                    <div class="gift-card">
+                        <div class="bank-logo">🏦</div>
+                        <h3>Bank BNI</h3>
+                        <p class="account-name">Lina Fadilah</p>
+                        <div class="account-number" id="accountBNI">1914001090</div>
+                        <button class="btn-copy" onclick="copyAccount('accountBNI')">📋 Salin Nomor Rekening</button>
+                    </div>
+                    <div class="gift-card">
+                        <div class="bank-logo">🏦</div>
+                        <h3>Bank BRI</h3>
+                        <p class="account-name">Ibnu Hasyim</p>
+                        <div class="account-number" id="accountBRI">588601039439504</div>
+                        <button class="btn-copy" onclick="copyAccount('accountBRI')">📋 Salin Nomor Rekening</button>
+                    </div>
+                    <div class="gift-card gift-address">
+                        <div class="bank-logo">🎁</div>
+                        <h3>Kirim Hadiah</h3>
+                        <p class="gift-address-text">Ds. Damarjati Watuanten RT 04 RW 02<br>Kalinyamatan, Jepara</p>
+                        <button class="btn-copy" onclick="copyAddress()">📋 Salin Alamat</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Wishes Section -->
+        <section class="wishes-section fade-in">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Ucapan & Doa</h2>
+                    <p>Berikan ucapan dan doa untuk kami</p>
+                </div>
+                <div class="wishes-form-container">
+                    <form class="wishes-form" id="wishesForm">
+                        <div class="form-group">
+                            <label for="wishName">Nama</label>
+                            <input type="text" id="wishName" name="name" required placeholder="Nama Anda">
+                        </div>
+                        <div class="form-group">
+                            <label for="wishMessage">Ucapan & Doa</label>
+                            <textarea id="wishMessage" name="message" required placeholder="Tulis ucapan dan doa untuk kami..." rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">Kirim Ucapan</button>
+                    </form>
+                </div>
+                <div class="wishes-list" id="wishesList">
+                    <!-- Wishes will be added here dynamically -->
+                    <div class="wish-item">
+                        <div class="wish-header">
+                            <strong>Budi Santoso</strong>
+                            <span class="wish-time">2 jam yang lalu</span>
+                        </div>
+                        <p class="wish-message">Selamat menempuh hidup baru! Semoga menjadi keluarga yang sakinah, mawaddah, warahmah. Barakallahu lakuma wa baraka alaikuma wa jama'a bainakuma fi khair.</p>
+                    </div>
+                    <div class="wish-item">
+                        <div class="wish-header">
+                            <strong>Siti Nurhaliza</strong>
+                            <span class="wish-time">5 jam yang lalu</span>
+                        </div>
+                        <p class="wish-message">MasyaAllah, bahagia sekali melihat kalian berdua. Semoga langgeng sampai kakek nenek ya! 💕</p>
+                    </div>
+                    <div class="wish-item">
+                        <div class="wish-header">
+                            <strong>Ahmad Fauzi</strong>
+                            <span class="wish-time">1 hari yang lalu</span>
+                        </div>
+                        <p class="wish-message">Selamat ya bro! Semoga diberi keturunan yang sholeh dan sholehah. Aamiin.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <p class="footer-thanks">Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu kepada kami.</p>
+                    <div class="footer-couple">
+                        <p>Wassalamu'alaikum Warahmatullahi Wabarakatuh</p>
+                        <h3>Ibnu & Fadilah</h3>
+                    </div>
+                    <div class="footer-credits">
+                        <p>Made with ❤️ for your special day</p>
+                        <p class="footer-year">© 2025 Wedding Invitation</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
